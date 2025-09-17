@@ -4,8 +4,8 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.116.1+-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 [![Status](https://img.shields.io/badge/Status-In%20Development-yellow.svg)]()
-[![GitHub issues](https://img.shields.io/github/issues/yourusername/PrzepisoMat.svg)](https://github.com/yourusername/PrzepisoMat/issues)
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/PrzepisoMat.svg)](https://github.com/yourusername/PrzepisoMat/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/TheDMNMachine/PrzepisoMat.svg)](https://github.com/TheDMNMachine/PrzepisoMat/issues)
+[![GitHub stars](https://img.shields.io/github/stars/TheDMNMachine/PrzepisoMat.svg)](https://github.com/TheDMNMachine/PrzepisoMat/stargazers)
 
 PrzepisoMat is an application for food scanning and meal planning. It uses AI-powered recipe extraction to process images and extract structured recipe data including ingredients and nutritional information.
 

@@ -40,6 +40,7 @@ venv.bak/
 out/
 .idea_modules/
 atlassian-ide-plugin.xml
+.idea
 
 # VS Code
 .vscode/
