@@ -1,0 +1,10 @@
+[project]
+name = "przepisomat"
+version = "0.1.0"
+description = "App for food scanning and planning"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.116.1",
+    "pydantic-ai>=1.0.1",
+    "python-dotenv>=1.0.0",
+]
